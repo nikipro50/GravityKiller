@@ -1,0 +1,6 @@
+name: GravityKiller
+version: '1.0'
+main: dev.nikipro50.gravityKiller.GravityKiller
+api-version: '1.21'
+authors: [ nikipro50 ]
+description: Removes gravity from sand, gravel, concrete powder, and other falling blocks. 
